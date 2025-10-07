@@ -1,0 +1,7 @@
+[
+  { "mode": "car", "distanceKm": 100, "travellers": 2, "driverPerDay": 300, "driverDays": 1, "hillsPercent": 0, "totalInInr": 3500 },
+  { "mode": "car", "distanceKm": 350, "travellers": 3, "driverPerDay": 300, "driverDays": 1, "hillsPercent": 10, "totalInInr": 12500 },
+  { "mode": "bus", "distanceKm": 350, "travellers": 2, "driverPerDay": 0, "driverDays": 0, "hillsPercent": 0, "totalInInr": 4200 },
+  { "mode": "train", "distanceKm": 350, "travellers": 2, "driverPerDay": 0, "driverDays": 0, "hillsPercent": 0, "totalInInr": 3600 },
+  { "mode": "flight", "distanceKm": 700, "travellers": 2, "driverPerDay": 0, "driverDays": 0, "hillsPercent": 0, "totalInInr": 18000 }
+]

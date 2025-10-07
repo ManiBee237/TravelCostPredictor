@@ -1,0 +1,21 @@
+{
+  "mode": "train",
+  "fields": [
+    "bias",
+    "distanceKm",
+    "travellers",
+    "driverDays",
+    "driverPerDay",
+    "hillsPercent"
+  ],
+  "weights": [
+    145.0303342048286,
+    3.0479062084291124,
+    28.232435105445376,
+    0,
+    0,
+    9.413371600294058
+  ],
+  "rows": 19,
+  "trainedAt": "2025-10-06T17:37:17.350Z"
+}

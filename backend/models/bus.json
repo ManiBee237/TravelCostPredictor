@@ -1,0 +1,21 @@
+{
+  "mode": "bus",
+  "fields": [
+    "bias",
+    "distanceKm",
+    "travellers",
+    "driverDays",
+    "driverPerDay",
+    "hillsPercent"
+  ],
+  "weights": [
+    196.68191507527104,
+    4.350288936255024,
+    -6.9184007113940424,
+    0,
+    0,
+    23.762470306266096
+  ],
+  "rows": 18,
+  "trainedAt": "2025-10-06T17:37:17.349Z"
+}

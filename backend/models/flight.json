@@ -1,0 +1,21 @@
+{
+  "mode": "flight",
+  "fields": [
+    "bias",
+    "distanceKm",
+    "travellers",
+    "driverDays",
+    "driverPerDay",
+    "hillsPercent"
+  ],
+  "weights": [
+    1509.0211144581356,
+    10.651571790631303,
+    390.18388968974546,
+    0,
+    0,
+    0
+  ],
+  "rows": 27,
+  "trainedAt": "2025-10-06T17:37:17.352Z"
+}

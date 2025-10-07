@@ -1,0 +1,30 @@
+[
+  { "mode": "car", "distanceKm": 80,  "travellers": 1, "driverPerDay": 0,   "driverDays": 0, "hillsPercent": 0,  "totalInInr": 1360 },
+  { "mode": "car", "distanceKm": 150, "travellers": 2, "driverPerDay": 0,   "driverDays": 0, "hillsPercent": 0,  "totalInInr": 2300 },
+  { "mode": "car", "distanceKm": 220, "travellers": 3, "driverPerDay": 0,   "driverDays": 0, "hillsPercent": 0,  "totalInInr": 3240 },
+  { "mode": "car", "distanceKm": 350, "travellers": 3, "driverPerDay": 300, "driverDays": 1, "hillsPercent": 10, "totalInInr": 5520 },
+  { "mode": "car", "distanceKm": 500, "travellers": 4, "driverPerDay": 300, "driverDays": 1, "hillsPercent": 0,  "totalInInr": 7000 },
+  { "mode": "car", "distanceKm": 700, "travellers": 4, "driverPerDay": 300, "driverDays": 2, "hillsPercent": 15, "totalInInr": 10960 },
+
+  { "mode": "bus", "distanceKm": 100, "travellers": 1, "driverPerDay": 0, "driverDays": 0, "hillsPercent": 0,  "totalInInr": 650 },
+  { "mode": "bus", "distanceKm": 150, "travellers": 2, "driverPerDay": 0, "driverDays": 0, "hillsPercent": 0,  "totalInInr": 950 },
+  { "mode": "bus", "distanceKm": 350, "travellers": 2, "driverPerDay": 0, "driverDays": 0, "hillsPercent": 0,  "totalInInr": 1950 },
+  { "mode": "bus", "distanceKm": 350, "travellers": 3, "driverPerDay": 0, "driverDays": 0, "hillsPercent": 0,  "totalInInr": 2000 },
+  { "mode": "bus", "distanceKm": 500, "travellers": 2, "driverPerDay": 0, "driverDays": 0, "hillsPercent": 10, "totalInInr": 2950 },
+  { "mode": "bus", "distanceKm": 700, "travellers": 3, "driverPerDay": 0, "driverDays": 0, "hillsPercent": 0,  "totalInInr": 3750 },
+  { "mode": "bus", "distanceKm": 900, "travellers": 4, "driverPerDay": 0, "driverDays": 0, "hillsPercent": 10, "totalInInr": 5250 },
+
+  { "mode": "train", "distanceKm": 150, "travellers": 1, "driverPerDay": 0, "driverDays": 0, "hillsPercent": 0,  "totalInInr": 655 },
+  { "mode": "train", "distanceKm": 200, "travellers": 2, "driverPerDay": 0, "driverDays": 0, "hillsPercent": 0,  "totalInInr": 910 },
+  { "mode": "train", "distanceKm": 350, "travellers": 2, "driverPerDay": 0, "driverDays": 0, "hillsPercent": 0,  "totalInInr": 1435 },
+  { "mode": "train", "distanceKm": 500, "travellers": 3, "driverPerDay": 0, "driverDays": 0, "hillsPercent": 0,  "totalInInr": 2040 },
+  { "mode": "train", "distanceKm": 700, "travellers": 2, "driverPerDay": 0, "driverDays": 0, "hillsPercent": 0,  "totalInInr": 2660 },
+  { "mode": "train", "distanceKm": 900, "travellers": 4, "driverPerDay": 0, "driverDays": 0, "hillsPercent": 10, "totalInInr": 3835 },
+
+  { "mode": "flight", "distanceKm": 300,  "travellers": 1, "driverPerDay": 0, "driverDays": 0, "hillsPercent": 0, "totalInInr": 4900 },
+  { "mode": "flight", "distanceKm": 500,  "travellers": 1, "driverPerDay": 0, "driverDays": 0, "hillsPercent": 0, "totalInInr": 6500 },
+  { "mode": "flight", "distanceKm": 700,  "travellers": 2, "driverPerDay": 0, "driverDays": 0, "hillsPercent": 0, "totalInInr": 8600 },
+  { "mode": "flight", "distanceKm": 900,  "travellers": 2, "driverPerDay": 0, "driverDays": 0, "hillsPercent": 0, "totalInInr": 10200 },
+  { "mode": "flight", "distanceKm": 1200, "travellers": 3, "driverPerDay": 0, "driverDays": 0, "hillsPercent": 0, "totalInInr": 13100 },
+  { "mode": "flight", "distanceKm": 1500, "travellers": 1, "driverPerDay": 0, "driverDays": 0, "hillsPercent": 0, "totalInInr": 14500 }
+]
